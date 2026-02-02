@@ -1,0 +1,26 @@
+{
+  "name": "jpg-to-excel-utils",
+  "version": "1.0.0",
+  "description": "Essential validation utilities for verifying image quality before converting JPG to Excel tables.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jpg-to-excel/jpg-to-excel-utils"
+  },
+  "keywords": [
+    "jpg to excel",
+    "image validator",
+    "table extraction",
+    "ocr helper",
+    "png to excel"
+  ],
+  "author": "JPG to Excel Team",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/jpg-to-excel/jpg-to-excel-utils/issues"
+  },
+  "homepage": "https://jpg-to-excel.org"
+}
